@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\system\\Downloads\\Events_Delegates\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{504F7A4E-73BB-49B3-9847-40CBE15484C6}|CurrencyExchange.Main\\CurrencyExchange.Main.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.main\\services\\consoleinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504F7A4E-73BB-49B3-9847-40CBE15484C6}|CurrencyExchange.Main\\CurrencyExchange.Main.csproj|solutionrelative:currencyexchange.main\\services\\consoleinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504F7A4E-73BB-49B3-9847-40CBE15484C6}|CurrencyExchange.Main\\CurrencyExchange.Main.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504F7A4E-73BB-49B3-9847-40CBE15484C6}|CurrencyExchange.Main\\CurrencyExchange.Main.csproj|solutionrelative:currencyexchange.main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46D885C5-395E-4794-B75C-5E7CA74B05CF}|CurrencyExhange.Console\\CurrencyExhange.Console.csproj|e:\\system\\downloads\\events_delegates\\currencyexhange.console\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46D885C5-395E-4794-B75C-5E7CA74B05CF}|CurrencyExhange.Console\\CurrencyExhange.Console.csproj|solutionrelative:currencyexhange.console\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.trading\\bots\\trendfollowingbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|solutionrelative:currencyexchange.trading\\bots\\trendfollowingbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.trading\\bots\\simplearbitragebot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|solutionrelative:currencyexchange.trading\\bots\\simplearbitragebot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.trading\\interfaces\\itradingbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|solutionrelative:currencyexchange.trading\\interfaces\\itradingbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.core\\services\\currencyexchangeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|solutionrelative:currencyexchange.core\\services\\currencyexchangeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.core\\interfaces\\icurrencyexchangeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|solutionrelative:currencyexchange.core\\interfaces\\icurrencyexchangeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.core\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|solutionrelative:currencyexchange.core\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.core\\models\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1226430-A662-401F-A0A5-7E7F81B6004E}|CurrencyExchange.Core\\CurrencyExchange.Core.csproj|solutionrelative:currencyexchange.core\\models\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|e:\\system\\downloads\\events_delegates\\currencyexchange.trading\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EAED83F-78C3-4737-8912-86BB72D7729C}|CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj|solutionrelative:currencyexchange.trading\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleInterface.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\Services\\ConsoleInterface.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Main\\Services\\ConsoleInterface.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\Services\\ConsoleInterface.cs",
+              "RelativeToolTip": "CurrencyExchange.Main\\Services\\ConsoleInterface.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAqwC8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:14:32.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\Program.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Main\\Program.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\Program.cs",
+              "RelativeToolTip": "CurrencyExchange.Main\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:13:16.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrendFollowingBot.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Bots\\TrendFollowingBot.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Trading\\Bots\\TrendFollowingBot.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Bots\\TrendFollowingBot.cs",
+              "RelativeToolTip": "CurrencyExchange.Trading\\Bots\\TrendFollowingBot.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:07:56.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Currency.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Models\\Currency.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Core\\Models\\Currency.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Models\\Currency.cs",
+              "RelativeToolTip": "CurrencyExchange.Core\\Models\\Currency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:03:01.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimpleArbitrageBot.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Bots\\SimpleArbitrageBot.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Trading\\Bots\\SimpleArbitrageBot.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Bots\\SimpleArbitrageBot.cs",
+              "RelativeToolTip": "CurrencyExchange.Trading\\Bots\\SimpleArbitrageBot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:00:21.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITradingBot.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Interfaces\\ITradingBot.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Trading\\Interfaces\\ITradingBot.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Interfaces\\ITradingBot.cs",
+              "RelativeToolTip": "CurrencyExchange.Trading\\Interfaces\\ITradingBot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:59:29.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExhange.Console\\Class1.cs",
+              "RelativeDocumentMoniker": "CurrencyExhange.Console\\Class1.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExhange.Console\\Class1.cs",
+              "RelativeToolTip": "CurrencyExhange.Console\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:55:05.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CurrencyExchangeService.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Services\\CurrencyExchangeService.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Core\\Services\\CurrencyExchangeService.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Services\\CurrencyExchangeService.cs",
+              "RelativeToolTip": "CurrencyExchange.Core\\Services\\CurrencyExchangeService.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAgwAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:56:43.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICurrencyExchangeService.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Interfaces\\ICurrencyExchangeService.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Core\\Interfaces\\ICurrencyExchangeService.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Interfaces\\ICurrencyExchangeService.cs",
+              "RelativeToolTip": "CurrencyExchange.Core\\Interfaces\\ICurrencyExchangeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:56:11.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Core\\Models\\Order.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\Models\\Order.cs",
+              "RelativeToolTip": "CurrencyExchange.Core\\Models\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:55:34.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Class1.cs",
+              "RelativeDocumentMoniker": "CurrencyExchange.Trading\\Class1.cs",
+              "ToolTip": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\Class1.cs",
+              "RelativeToolTip": "CurrencyExchange.Trading\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:54:08.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 252,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
