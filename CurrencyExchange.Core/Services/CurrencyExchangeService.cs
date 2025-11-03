@@ -18,13 +18,15 @@ namespace CurrencyExchange.Core.Services
         private readonly Random _random;
 
 
-        public CurrencyExchangeService( ConcurrentDictionary<string, Currency> currencies, List<Order> orderHistory )
+        public CurrencyExchangeService(ConcurrentDictionary<string, Currency> currencies)
         {
 
             _currencies = currencies;
-            _orderHistory = orderHistory;
+            _orderHistory = new List<Order>();
             _random = new Random();
-        }
+            InitializeCurrencies();
+
+		}
 
 
         private void InitializeCurrencies()
@@ -41,13 +43,13 @@ namespace CurrencyExchange.Core.Services
             {
                 while (true)
                 {
-                    await SimulatePriceChanges();
+                    SimulatePriceChanges();
                     await Task.Delay(2000);
                 }
             });
         }
 
-        private async Task SimulatePriceChanges()
+        private void SimulatePriceChanges()
         {
             foreach(var currency in _currencies.Values)
             {

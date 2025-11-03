@@ -8,7 +8,7 @@ namespace CurrencyExchange.Trading.Bots
 {
     public class TrendFollowingBot : ITradingBot
     {
-        public string Name => "Trend Following Bot";
+        public string Name => "Тренд бот";
         public decimal TotalProfit { get; private set; }
 
         private readonly ICurrencyExchangeService _exchange;

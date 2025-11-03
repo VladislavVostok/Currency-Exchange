@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "HwxiUsM6qFg=",
+  "dgSpecHash": "r88o7y7AjIw=",
   "success": true,
-  "projectFilePath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Студент\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\Студент\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+  ],
   "logs": []
 }

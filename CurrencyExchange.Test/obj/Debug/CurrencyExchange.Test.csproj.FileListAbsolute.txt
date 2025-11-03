@@ -1,0 +1,6 @@
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\bin\Debug\CurrencyExchange.Test.dll
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\bin\Debug\CurrencyExchange.Test.pdb
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\obj\Debug\CurrencyExchange.Test.csproj.AssemblyReference.cache
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\obj\Debug\CurrencyExchange.Test.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\obj\Debug\CurrencyExchange.Test.dll
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Test\obj\Debug\CurrencyExchange.Test.pdb

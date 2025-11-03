@@ -1,0 +1,9 @@
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\bin\Debug\CurrencyExchange.Trading.dll
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\bin\Debug\CurrencyExchange.Trading.pdb
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\bin\Debug\CurrencyExchange.Core.dll
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\bin\Debug\CurrencyExchange.Core.pdb
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\obj\Debug\CurrencyExchange.Trading.csproj.AssemblyReference.cache
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\obj\Debug\CurrencyExchange.Trading.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\obj\Debug\Currency.4EB9885E.Up2Date
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\obj\Debug\CurrencyExchange.Trading.dll
+C:\Users\Студент\Desktop\Vladislav\Currency-Exchange\CurrencyExchange.Trading\obj\Debug\CurrencyExchange.Trading.pdb

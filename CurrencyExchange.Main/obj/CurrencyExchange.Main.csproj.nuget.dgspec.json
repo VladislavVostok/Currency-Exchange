@@ -1,44 +1,39 @@
 {
   "format": 1,
   "restore": {
-    "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj": {}
+    "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj": {}
   },
   "projects": {
-    "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
+    "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
       "restore": {
-        "projectUniqueName": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj",
+        "projectUniqueName": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj",
         "projectName": "CurrencyExchange.Core",
-        "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj",
-        "UsingMicrosoftNETSdk": false,
+        "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj",
         "frameworks": {
-          "net472": {
+          "net48": {
             "projectReferences": {}
           }
         }
       },
       "frameworks": {
-        "net472": {}
+        "net48": {}
       }
     },
-    "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj": {
+    "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
+        "projectUniqueName": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
         "projectName": "CurrencyExchange.Main",
-        "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Main\\obj\\",
+        "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\CurrencyExchange.Main.csproj",
+        "packagesPath": "C:\\Users\\Студент\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Main\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "E:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\Студент\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
@@ -46,14 +41,17 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {
-              "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
-                "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj"
+              "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
+                "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj"
               },
-              "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj": {
-                "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj"
+              "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Test\\CurrencyExchange.Test.csproj": {
+                "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Test\\CurrencyExchange.Test.csproj"
+              },
+              "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj": {
+                "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj"
               }
             }
           }
@@ -67,12 +65,17 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "10.0.100"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -89,28 +92,42 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100-rc.2.25502.107/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj": {
+    "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Test\\CurrencyExchange.Test.csproj": {
       "restore": {
-        "projectUniqueName": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj",
-        "projectName": "CurrencyExchange.Trading",
-        "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj",
-        "UsingMicrosoftNETSdk": false,
+        "projectUniqueName": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Test\\CurrencyExchange.Test.csproj",
+        "projectName": "CurrencyExchange.Test",
+        "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Test\\CurrencyExchange.Test.csproj",
         "frameworks": {
-          "net472": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj",
+        "projectName": "CurrencyExchange.Trading",
+        "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Trading\\CurrencyExchange.Trading.csproj",
+        "frameworks": {
+          "net48": {
             "projectReferences": {
-              "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
-                "projectPath": "E:\\system\\Downloads\\Events_Delegates\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj"
+              "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj": {
+                "projectPath": "C:\\Users\\Студент\\Desktop\\Vladislav\\Currency-Exchange\\CurrencyExchange.Core\\CurrencyExchange.Core.csproj"
               }
             }
           }
         }
       },
       "frameworks": {
-        "net472": {}
+        "net48": {}
       }
     }
   }

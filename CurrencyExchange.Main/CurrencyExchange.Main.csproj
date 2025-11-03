@@ -2,13 +2,18 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\CurrencyExchange.Core\CurrencyExchange.Core.csproj" />
+    <ProjectReference Include="..\CurrencyExchange.Test\CurrencyExchange.Test.csproj" />
     <ProjectReference Include="..\CurrencyExchange.Trading\CurrencyExchange.Trading.csproj" />
   </ItemGroup>
 

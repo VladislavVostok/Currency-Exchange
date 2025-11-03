@@ -1,15 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 18
-VisualStudioVersion = 18.0.11111.16
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyExchange.Core", "CurrencyExchange.Core\CurrencyExchange.Core.csproj", "{A1226430-A662-401F-A0A5-7E7F81B6004E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyExchange.Trading", "CurrencyExchange.Trading\CurrencyExchange.Trading.csproj", "{3EAED83F-78C3-4737-8912-86BB72D7729C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyExhange.Console", "CurrencyExhange.Console\CurrencyExhange.Console.csproj", "{46D885C5-395E-4794-B75C-5E7CA74B05CF}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CurrencyExchange.Main", "CurrencyExchange.Main\CurrencyExchange.Main.csproj", "{504F7A4E-73BB-49B3-9847-40CBE15484C6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyExchange.Main", "CurrencyExchange.Main\CurrencyExchange.Main.csproj", "{504F7A4E-73BB-49B3-9847-40CBE15484C6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyExchange.Test", "CurrencyExchange.Test\CurrencyExchange.Test.csproj", "{3341D4A7-9028-4187-B932-015917049A3F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,14 +25,14 @@ Global
 		{3EAED83F-78C3-4737-8912-86BB72D7729C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3EAED83F-78C3-4737-8912-86BB72D7729C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3EAED83F-78C3-4737-8912-86BB72D7729C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{46D885C5-395E-4794-B75C-5E7CA74B05CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{46D885C5-395E-4794-B75C-5E7CA74B05CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{46D885C5-395E-4794-B75C-5E7CA74B05CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{46D885C5-395E-4794-B75C-5E7CA74B05CF}.Release|Any CPU.Build.0 = Release|Any CPU
 		{504F7A4E-73BB-49B3-9847-40CBE15484C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{504F7A4E-73BB-49B3-9847-40CBE15484C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{504F7A4E-73BB-49B3-9847-40CBE15484C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{504F7A4E-73BB-49B3-9847-40CBE15484C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3341D4A7-9028-4187-B932-015917049A3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3341D4A7-9028-4187-B932-015917049A3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3341D4A7-9028-4187-B932-015917049A3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3341D4A7-9028-4187-B932-015917049A3F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

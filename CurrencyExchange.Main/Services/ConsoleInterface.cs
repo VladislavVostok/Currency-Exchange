@@ -10,7 +10,7 @@ namespace CurrencyExchange.Main.Services
         private readonly List<ITradingBot> _bots;
 
 
-        public ConsoleInterface(ICurrencyExchange exchange, IEnumerable<ITradingBot> bots)
+        public ConsoleInterface(ICurrencyExchangeService exchange, IEnumerable<ITradingBot> bots)
         {
             _exchange = exchange;
             _bots = bots.ToList();
@@ -18,7 +18,9 @@ namespace CurrencyExchange.Main.Services
             // Подписка на события
             _exchange.OnPriceUpdate += DisplayPriceUpdate;
             _exchange.OnOrderExecuted += DisplayOrderExecuted;
-        }
+            _exchange.OnMarketData += DisplayMessages;
+
+		}
 
         // Методы отображения как в предыдущем примере...
         public void DisplayMenu()
@@ -49,7 +51,14 @@ namespace CurrencyExchange.Main.Services
             Console.WriteLine($"{currencyPair}: {newPrice}");
             Console.ResetColor();
         }
-        private void DisplayOrderExecuted(Order order)
+		private void DisplayMessages(string message)
+		{
+			Console.ForegroundColor = ConsoleColor.Magenta;
+			Console.WriteLine($"{message}");
+			Console.ResetColor();
+		}
+
+		private void DisplayOrderExecuted(Order order)
         {
             Console.ForegroundColor = ConsoleColor.Green;
             Console.WriteLine($"ORDER EXECUTED: {order.Type} {order.Amount} {order.CurrencyPair} at {order.Price}");
